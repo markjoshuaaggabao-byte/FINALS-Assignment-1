@@ -1,0 +1,26 @@
+# List
+fruits = ["banana" , "apple" , "guava"]
+fruits.append ("cherry")
+fruits.remove ("banana")
+fruits.sort()
+print(fruits)
+
+# Tuple
+fruits_tuple = ("banana" , "apple" , "guava")
+temp = list(fruits_tuple)
+temp[0] = "cherry" 
+fruits_tuple = tuple(temp)
+print(fruits_tuple)
+# Tuple is a element that you cant change like adding and removing.you need to change it by using a list so you can interact.
+
+# Set
+fruits_set = {"banana", "apple", "guava"}
+fruits_set.add("orange")        
+fruits_set.remove("apple") 
+print(fruits_set)
+
+# Dictionary
+student = {"name": "Aggabao", "age": 18}
+student["grade"] = 1.50       
+student["age"] = 19        
+print(student.keys())
